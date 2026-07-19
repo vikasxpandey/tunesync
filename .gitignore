@@ -1,0 +1,17 @@
+# Xcode / Swift
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+*.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+
+# App Bundles
+*.app/
+TuneSync.app/
+
+# Temp files
+*.swp
+*~
